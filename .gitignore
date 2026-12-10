@@ -7,6 +7,8 @@ wheels/
 *.egg-info
 .pytest_cache/
 journey.txt
+secure_client.py
+secure_server.py
 
 # Virtual environments
 .venv
